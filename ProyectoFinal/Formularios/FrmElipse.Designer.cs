@@ -121,6 +121,7 @@
             Controls.Add(txtRadioMenor);
             Controls.Add(txtRadioMayor);
             Name = "FrmElipse";
+            StartPosition = FormStartPosition.CenterScreen;
             Text = "Elipse";
             ResumeLayout(false);
             PerformLayout();
